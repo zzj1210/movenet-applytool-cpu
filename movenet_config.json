@@ -1,0 +1,10 @@
+{
+  "model_path": "./models/lightning_tf.tflite",
+  "input_size": 192,
+  "min_confidence": 0.3,
+  "use_smart_crop": true,
+  "output_fps": null,
+  "preview_enabled": true,
+  "last_video_path": "./input/kunvideo.mp4",
+  "last_output_dir": "./output"
+}
